@@ -1,0 +1,38 @@
+[
+  {
+    "id": "music_general",
+    "name": "Umumiy fanlar",
+    "items": [
+      "Musiqa nazariyasi",
+      "Musiqa adabiyoti",
+      "Jamoa ijroçiligi (Xor, Orkestr, Ansambl, Kvartet, Trio)"
+    ]
+  },
+  {
+    "id": "music_special",
+    "name": "Mutaxassislik fanlari",
+    "items": [
+      "Fortepiano",
+      "Torli çolğular (Violonçel, Skripka va boşqalar)",
+      "Damli çolğular (Klarnet, Fleyta, Fagot va boşqalar)",
+      "Xalq çolğulari (Qaşqar rubob, Doira, Nay va boşqalar)",
+      "Anʼanaviy çolğular (Qaşqar rubobi, Dutor, Tanbur, Ğijjak, Doira va boşqalar)",
+      "Xonandalik (Anʼanaviy baxşiçilik, Anʼanaviy xonandalik, Akademik xonandalik, Estrada xonandaligi)",
+      "Teatr sanʼati"
+    ]
+  },
+  {
+    "id": "visual_arts",
+    "name": "Tasviriy sanʼat",
+    "items": [
+      "Tasviriy sanʼat"
+    ]
+  },
+  {
+    "id": "library",
+    "name": "Kutubxona",
+    "items": [
+      "Elektron kitoblar va öquv materiallari"
+    ]
+  }
+]
