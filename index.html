@@ -1,56 +1,179 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="uz">
 <head>
-<meta çarset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>13-son BMSM — Elektron taʼlim</title>
 <script src="https://telegram.org/js/telegram-web-app.js"></script>
 <style>
-:root{font-family:Arial,sans-serif;color:#17324d;background:#f3f8ff}
-*{box-sizing:border-box}body{margin:0;padding:18px}.wrap{max-width:680px;margin:auto}
-.hero{background:linear-gradient(135deg,#0878d1,#164a9b);color:white;border-radius:22px;padding:23px}
-.hero small{color:#d7eaff}.card{background:white;border-radius:16px;padding:16px;margin:12px 0;box-şadow:0 4px 18px #174a8010}
+*{box-sizing:border-box}
+body{margin:0;padding:16px;font-family:Arial,sans-serif;background:#f3f8ff;color:#17324d}
+.wrap{max-width:680px;margin:auto}
+.hero{background:linear-gradient(135deg,#0878d1,#164a9b);color:white;border-radius:20px;padding:24px}
+.card{background:white;border-radius:16px;padding:16px;margin:14px 0}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.tile{border:1px solid #dce9f8;border-radius:14px;padding:14px;background:#fff;text-align:left;color:#17324d;font-size:14px;min-height:86px}
-.tile b{display:block;margin:5px 0}.tile small{color:#6c8298}
-details{border:1px solid #dce9f8;border-radius:13px;margin:9px 0;padding:12px;background:#fff}
-summary{font-weight:700;cursor:pointer;color:#164a9b}
-ul{padding-left:20px;margin-bottom:3px}li{padding:6px 0;line-height:1.35}
-.status{padding:12px;border-radius:12px;background:#e8f3ff;margin-top:12px}
-</style></head>
-<body><div class="wrap">
-<div class="hero"><small>ELEKTRON TAʼLIM PLATFORMASI</small><h2>13-son Bolalar musiqa va sanʼat maktabi</h2><p>Bilim oliş, maşq qiliş va natijalarni kuzatiş maydoni.</p></div>
-<div class="card"><h3 id="welcome">Assalomu alaykum!</h3><div id="status" class="status">Platformaga xuş kelibsiz. Kiriş holati tekşirilmoqda…</div></div>
-<div class="card"><h3>Öquv bölimlari</h3><div class="grid">
-<button class="tile">📝<b>Testlar</b><small>Fanlar böyiça bilimni tekşiriş</small></button>
-<button class="tile">📚<b>Elektron darslik</b><small>Kitob va öquv materiallari</small></button>
-<button class="tile">🎧<b>Audio va video</b><small>Musiqa tinglaş va videodarslar</small></button>
-<button class="tile">📊<b>Natijalar</b><small>Baholar va testlar tarixi</small></button>
-<button class="tile">📅<b>Dars jadvali</b><small>Maşğulotlar jadvali</small></button>
-<button class="tile">📨<b>Eʼlonlar</b><small>Maktab xabarlari</small></button>
-</div></div>
-<div class="card"><h3>Fanlar va yönalişlar</h3>
-<details open><summary>🎼 Musiqa bölimi — Umumiy fanlar</summary><ul>
-<li>Musiqa nazariyasi</li><li>Musiqa adabiyoti</li><li>Jamoa ijroçiligi (Xor, Orkestr, Ansambl, Kvartet, Trio)</li>
-</ul></details>
-<details><summary>🎹 Musiqa bölimi — Mutaxassislik fanlari</summary><ul>
-<li>Fortepiano</li><li>Torli çolğular (Violonçel, Skripka va boşqalar)</li>
-<li>Damli çolğular (Klarnet, Fleyta, Fagot va boşqalar)</li>
-<li>Xalq çolğulari (Qaşqar rubob, Doira, Nay va boşqalar)</li>
-<li>Anʼanaviy çolğular (Qaşqar rubobi, Dutor, Tanbur, Ğijjak, Doira va boşqalar)</li>
-<li>Xonandalik (Anʼanaviy baxşiçilik, Anʼanaviy xonandalik, Akademik xonandalik, Estrada xonandaligi)</li>
-<li>Teatr sanʼati</li>
-</ul></details>
-<details><summary>🎨 Tasviriy sanʼat</summary><ul><li>Tasviriy sanʼat</li></ul></details>
-<details><summary>📖 Kutubxona</summary><ul><li>Elektron kitoblar va öquv materiallari</li></ul></details>
+.tile{background:#f7faff;border:1px solid #dce9f8;border-radius:12px;padding:14px;text-align:left;color:#17324d}
+details{background:white;border:1px solid #dce9f8;border-radius:12px;padding:13px;margin:10px 0}
+summary{font-weight:bold;color:#164a9b;cursor:pointer}
+li{padding:5px 0}
+.note{background:#e8f3ff;padding:12px;border-radius:10px}
+h2,h3{margin-top:8px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<div class="hero">
+<small>ELEKTRON TAʼLIM PLATFORMASI</small>
+<h2>13-son Bolalar musiqa va sanʼat maktabi</h2>
+<p>Bilim olish, mashq qilish va natijalarni kuzatish maydoni.</p>
+</div>
+
+<div class="card">
+<h3 id="welcome">Assalomu alaykum!</h3>
+<div class="note" id="status">
+13-son BMSM elektron taʼlim platformasiga xush kelibsiz!
 </div>
 </div>
+
+<div class="card">
+<h3>O‘quv bo‘limlari</h3>
+<div class="grid">
+<div class="tile">📝<b>Testlar</b><p>Bilimni tekshirish</p></div>
+<div class="tile">📚<b>Elektron darslik</b><p>Kitoblar va materiallar</p></div>
+<div class="tile">🎧<b>Audio va video</b><p>Musiqa va videodarslar</p></div>
+<div class="tile">📊<b>Natijalar</b><p>Testlar tarixi</p></div>
+<div class="tile">📅<b>Dars jadvali</b><p>Mashg‘ulotlar jadvali</p></div>
+<div class="tile">📨<b>Eʼlonlar</b><p>Maktab xabarlari</p></div>
+</div>
+</div>
+
+<div class="card">
+<h3>Fanlar va yo‘nalishlar</h3>
+
+<details open>
+<summary>🎼 Musiqa bo‘limi — Umumiy fanlar</summary>
+<ul>
+<li>Musiqa nazaryasi</li>
+<li>Musiqa adabiyoti</li>
+<li>Jamoa ijrochiligi:
+Xor, Orkestr, Ansambl, Kvartet, Trio</li>
+</ul>
+</details>
+
+<details>
+<summary>🎹 4. Fortepiano — 7 yillik</summary>
+<ul><li>Fortepiano</li></ul>
+</details>
+
+<details>
+<summary>🎻 5. Torli cholg‘ular — 7 yillik</summary>
+<ul>
+<li>Skripka</li>
+<li>Alt (viola)</li>
+<li>Violonçel</li>
+<li>Kontrabas</li>
+</ul>
+</details>
+
+<details>
+<summary>🎷 6. Damli cholg‘ular — 5 yillik</summary>
+<ul>
+<li>Fleyta</li>
+<li>Pikolo fleyta</li>
+<li>Klarnet</li>
+<li>Goboy</li>
+<li>Fagot</li>
+<li>Saksofon</li>
+<li>Valtorna</li>
+</ul>
+</details>
+
+<details>
+<summary>🎵 7. Xalq cholg‘ulari — 5 yillik</summary>
+<ul>
+<li>Qashqar rubob</li>
+<li>Afg‘on rubob</li>
+<li>Prima rubob</li>
+<li>Dutor</li>
+<li>Dutor bas</li>
+<li>Dutor prima</li>
+<li>Dutor alt</li>
+<li>Qobuz bas</li>
+<li>Nay</li>
+<li>Qo‘shnay</li>
+<li>Surnay</li>
+<li>Chang</li>
+<li>Doira</li>
+<li>Nog‘ora</li>
+<li>G‘ijjak</li>
+<li>G‘ijjak alt</li>
+</ul>
+</details>
+
+<details>
+<summary>🎼 8. Anʼanaviy cholg‘ular — 5 yillik</summary>
+<ul>
+<li>Dutor</li>
+<li>Tanbur</li>
+<li>G‘ijjak</li>
+<li>Qashqar rubobi</li>
+<li>Afg‘on rubobi</li>
+<li>Nay</li>
+<li>Qo‘shnay</li>
+<li>Doira</li>
+<li>Chang</li>
+<li>Ud</li>
+<li>Qonun</li>
+</ul>
+</details>
+
+<details>
+<summary>🎤 9. Xonandalik — 5 yillik</summary>
+<ul>
+<li>Anʼanaviy baxshichilik</li>
+<li>Anʼanaviy xonandalik</li>
+<li>Akademik xonandalik</li>
+<li>Estrada xonandalik</li>
+</ul>
+</details>
+
+<details>
+<summary>🎭 10. Teatr sanʼati — 5 yillik</summary>
+<ul><li>Teatr sanʼati</li></ul>
+</details>
+
+<details>
+<summary>🎨 Tasviriy sanʼati</summary>
+<ul><li>Tasviriy sanʼat</li></ul>
+</details>
+
+<details>
+<summary>📖 Kutubxona</summary>
+<ul><li>Elektron kitoblar</li><li>O‘quv materiallari</li></ul>
+</details>
+</div>
+
+<div class="card">
+<div class="note">
+<strong>13-son BMSM</strong><br>
+Elektron taʼlim platformasi
+</div>
+</div>
+
+</div>
+
 <script>
-const tg=window.Telegram?.WebApp;tg?.ready();tg?.expand();
-(async()=>{const s=document.getElementById(ʼstatusʼ);
-if(!tg?.initData){s.textContent="Mini Appʼni Telegram bot içidan oçing.";return;}
-try{const r=await fetç(ʼ/api/meʼ,{method:ʼPOSTʼ,headers:{ʼContent-Typeʼ:ʼapplication/jsonʼ},body:JSON.stringify({init_data:tg.initData})});
-const d=await r.json();if(!r.ok)throw new Error(d.detail||"Kiriş rad etildi");
-document.getElementById(ʼwelcomeʼ).textContent=ʼAssalomu alaykum, ʼ+d.full_name+ʼ!ʼ;
-s.textContent="Kiriş tasdiqlandi. Fanlar bölimi tanlaş uçun tayyor.";
-}catç(e){s.textContent=e.message;}})();
-</script></body></html>
+const tg = window.Telegram?.WebApp;
+if (tg) {
+  tg.ready();
+  tg.expand();
+  const user = tg.initDataUnsafe?.user;
+  if (user?.first_name) {
+    document.getElementById("welcome").textContent =
+      "Assalomu alaykum, " + user.first_name + "!";
+  }
+}
+</script>
+</body>
+</html>
